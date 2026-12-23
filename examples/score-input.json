@@ -1,0 +1,46 @@
+{
+  "jd_requirements": [
+    {"id": "R1", "text": "3 年以上后端开发经验"},
+    {"id": "R2", "text": "熟悉 Kafka / RocketMQ 等消息队列，有生产调优经验"},
+    {"id": "R3", "text": "本科及以上学历"},
+    {"id": "B1", "text": "有开源项目贡献者优先"}
+  ],
+  "requirements": [
+    {
+      "requirement": "3 年以上后端开发经验",
+      "jd_ids": ["R1"],
+      "source": "任职要求 1：3 年以上后端开发经验",
+      "evidence": "简历写明 2021.07–至今担任后端工程师（约 5 年）",
+      "priority": "core",
+      "status": "match",
+      "required": true
+    },
+    {
+      "requirement": "熟悉 Kafka / RocketMQ 等消息队列并有生产调优经验",
+      "jd_ids": ["R2"],
+      "source": "任职要求 3：熟悉 Kafka / RocketMQ 等消息队列，有生产调优经验",
+      "evidence": "订单项目中提到使用 RocketMQ 解耦，未见 Kafka 与生产调优经验",
+      "priority": "general",
+      "status": "partial",
+      "required": false
+    },
+    {
+      "requirement": "本科及以上学历",
+      "jd_ids": ["R3"],
+      "source": "任职要求 5：本科及以上学历",
+      "evidence": "未见证据/待确认（简历未列教育经历）",
+      "priority": "general",
+      "status": "unknown",
+      "required": true
+    },
+    {
+      "requirement": "有开源项目贡献者优先",
+      "jd_ids": ["B1"],
+      "source": "加分项：有开源贡献优先",
+      "evidence": "未见证据/待确认",
+      "priority": "bonus",
+      "status": "unknown",
+      "required": false
+    }
+  ]
+}
